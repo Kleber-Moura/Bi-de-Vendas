@@ -29,4 +29,4 @@ flowchart LR
 - Os esquemas do projeto ficarão fora da lista de esquemas expostos pela Data API. As credenciais do pipeline serão fornecidas ao processo pelo ambiente. O Power BI armazenará sua própria credencial de leitura. [Esquemas personalizados no Supabase](https://supabase.com/docs/guides/api/using-custom-schemas)
 - Os identificadores de clientes e vendedores representam dados sintéticos. A estrutura usa códigos, rótulos fictícios e localidade no nível de UF.
 
-O conector Supabase retornou zero tabelas para a consulta aos esquemas `public`, `transacional` e `analitico` durante a fase 2. As estruturas neste documento são o desenho para as migrações da fase 3.
+O conector Supabase retornou zero tabelas na consulta aos esquemas `public`, `transacional` e `analitico` antes da fase 3. A estrutura foi implementada nas migrações e validada no PostgreSQL local. O [guia SQL](sql-e-migracoes.md) descreve a reprodução e os privilégios.
