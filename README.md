@@ -8,6 +8,8 @@ O período inicial planejado vai de janeiro de 2024 a junho de 2025. A base ser�
 
 A fase 1 preparou o ambiente e a estrutura do repositório. A fase 2 definiu o [modelo dimensional](docs/modelagem-dimensional.md) e seu [dicionário de dados](docs/dicionario-dados.md). Uma linha de venda representa um item de pedido. Uma linha de meta representa o faturamento planejado para um mês e uma região.
 
+A fase 3 implementou as migrações PostgreSQL e quatro consultas analíticas. O [guia SQL](docs/sql-e-migracoes.md) mostra como reproduzir e validar o banco localmente.
+
 ```mermaid
 flowchart LR
     A["Python: geração e validação"] --> B["PostgreSQL no Supabase: dados transacionais"]

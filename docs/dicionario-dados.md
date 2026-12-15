@@ -105,3 +105,5 @@ Restrições compostas adicionais de `fato_vendas`:
 - `(id_localidade, id_regiao)` → `dim_localidades(id_localidade, id_regiao)`.
 
 A categoria do item e os atributos copiados do cabeçalho são reconciliados com a origem durante a carga. Os identificadores de rastreio permitem essa conferência sem criar dependência por FK entre os dois esquemas.
+
+No PostgreSQL, `fato_vendas.valor_bruto` e `fato_vendas.valor_faturamento` são colunas geradas. Em `dim_calendario` e `dim_meses`, os atributos de data também são gerados a partir de suas chaves primárias. A carga omite essas colunas dos comandos de escrita.
